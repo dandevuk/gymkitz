@@ -12,11 +12,11 @@
     "section_CcJWat": {
       "type": "section",
       "blocks": {
-        "image_YfTrHb": {
+        "image_VymTQr": {
           "type": "image",
           "name": "t:names.image",
           "settings": {
-            "image": "shopify://shop_images/Untitled_Website.png",
+            "image": "shopify://shop_images/Gymkitz_Website_Banner.jpg",
             "link": "",
             "image_ratio": "adapt",
             "width": "fill",
@@ -37,7 +37,7 @@
         }
       },
       "block_order": [
-        "image_YfTrHb"
+        "image_VymTQr"
       ],
       "name": "t:names.rich_text_section",
       "settings": {
